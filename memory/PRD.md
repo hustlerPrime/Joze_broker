@@ -1,135 +1,175 @@
-# Musical Artist Landing Page - Product Requirements Document
+# ZOOMEX Crypto Exchange Interface - Product Requirements Document
 
 ## Original Problem Statement
-Build a beautiful artist landing page for a musical artist with modern design, vibrant colors, and conversion-focused layout.
+Replicate the ZOOMEX cryptocurrency exchange interface (https://www.zoouclouds.com/) with exact design, layout, and functionality.
 
 ## User Personas
-- **Primary**: Music fans discovering the artist
-- **Secondary**: Industry professionals (booking agents, collaborators)
-- **Tertiary**: Media and press
+- **Primary**: Cryptocurrency traders and investors
+- **Secondary**: New users exploring crypto markets
+- **Tertiary**: Day traders monitoring multiple pairs
 
 ## Architecture & Tech Stack
-- **Frontend**: React 19, Tailwind CSS, Shadcn UI components
-- **Styling**: BigFish design system (vibrant colors, solid backgrounds, rounded-full buttons, rounded-lg cards)
-- **Images**: High-quality curated images from Pexels/Unsplash
-- **Navigation**: Fixed header with smooth scroll
-- **Responsive**: Mobile-first approach
+- **Frontend**: React 19, Tailwind CSS, Lucide React icons
+- **Styling**: Dark theme with cyan accents (#1a2332 background, cyan #00d9d9)
+- **Layout**: Mobile-first responsive design
+- **Navigation**: Fixed header + sticky bottom navigation
 
 ## What's Been Implemented (December 2025)
 
 ### ✅ Completed Features
 
-#### 1. Hero Section
-- Full-screen impactful hero with background image
-- Artist name with large typography
-- Tagline and category tag
-- Stats display (monthly listeners, total streams, countries)
-- Dual CTAs (Listen Now, View Tour Dates)
-- Scroll indicator animation
-- Fixed navigation overlay
+#### 1. Header Component
+- Z logo with circular background
+- Search bar with "Search coin name" placeholder
+- Notification bell icon with red dot indicator
+- Chat/message icon
+- Fixed position with dark background
+- Border bottom separator
 
-#### 2. Navigation
-- Fixed header with transparency transitions on scroll
-- Logo with icon
-- Desktop menu (About, Music, Tours, Contact)
-- Mobile hamburger menu
-- Smooth scroll to sections
-- CTA button in nav
+#### 2. Banner Section
+- Full-width promotional image
+- Rounded corners
+- Responsive height (mobile: 128px, desktop: 192px)
+- Professional imagery
 
-#### 3. About Section
-- Two-column grid layout (image + content)
-- Artist bio and extended description
-- High-quality studio images
-- Stats grid (years experience, shows performed)
-- Decorative accent elements
+#### 3. News Card
+- ZOOMEX logo in cyan with bold branding
+- Breaking news headline in yellow text
+- "PRESIDENT TRUMP NAMES XRP, SOL, ADA, BTC AND ETH AS PART OF US CRYPTO RESERVE"
+- Crypto coin icons on the right (Bitcoin, altcoins)
+- Dark card background with padding
 
-#### 4. Music/Discography Section
-- Dark background section
-- 3-column responsive grid
-- 6 album/EP cards with:
-  - Album cover images
-  - Title, year, type (Album/EP/Single)
-  - Description
-  - Genre tags
-  - Play button
-  - Vibrant color-coded backgrounds
-  - Hover animations
+#### 4. Quick Actions Grid
+- 8 action buttons in 4x2 grid:
+  - Row 1: Invite, Deposit, Withdraw, Help Center
+  - Row 2: Pledge Loan, Mining Machine, Crypto Arbitrage, Loan
+- Icon-based navigation with lucide-react icons
+- Circular icon containers with borders
+- Labels below each icon
+- Hover effects with background color change
 
-#### 5. Tours Section
-- Upcoming tour dates list
-- Event cards with:
-  - Date and venue information
-  - Location with map pin icon
-  - Ticket status (Available/Sold Out/Presale)
-  - Get Tickets CTA button
-  - Calendar icon decoration
-- "View All Tour Dates" link
+#### 5. Featured Crypto Cards
+- 3-column grid displaying top cryptos:
+  - BTC/USDT: $66,508.93 (-2.28%)
+  - ETH/USDT: $1,926.31 (-2.51%)
+  - ETC/USDT: $33.0166 (-1.3%)
+- Price display with USD equivalent
+- Negative percentage badges in red/pink
+- Dark card backgrounds with borders
 
-#### 6. Contact Section
-- Contact form with fields:
-  - Name, Email, Subject, Message
-  - Form validation
-  - Mock submission with toast notification
-  - Loading state on submit
-- Dark background
-- Professional styling with focus states
+#### 6. Market Tabs
+- Three tabs: Hot (default), Gainers, New
+- Active tab highlighted in cyan with bottom border
+- Inactive tabs in gray with hover states
+- Smooth transitions
 
-#### 7. Footer
-- Three-column layout:
-  - Brand info with description
-  - Quick links navigation
-  - Newsletter signup
-- Social media links (Spotify, Instagram, YouTube, SoundCloud, Twitter) with lucide-react icons
-- Copyright and legal links
-- Hover effects and transitions
+#### 7. Trading List
+- Table with 3 columns:
+  - Trading pair (left aligned)
+  - Latest price (right aligned)
+  - 24h change (right aligned with badge)
+- 15 trading pairs:
+  - BTCUSDT, ETHUSDT, XRPUSDT, SOLUSDT, EOSUSDT
+  - BCHUSDT, LTCUSDT, ETCUSDT, LINKUSDT, DOGEUSDT
+  - DOTUSDT, ADAUSDT, USDCUSDT, SHIBUSDT, MANAUSDT
+- Negative percentages in red/pink rounded badges
+- Row hover effects
+- Scrollable list
 
-### Design System Implementation
-- ✅ Vibrant solid colors (no gradients)
-- ✅ Rounded-full buttons and tags
-- ✅ Rounded-lg cards
-- ✅ Proper color contrast
-- ✅ lucide-react icons (no emojis)
-- ✅ Smooth transitions and hover effects
-- ✅ Mobile responsive design
-- ✅ Accessibility features (focus states, ARIA labels)
+#### 8. Bottom Navigation
+- Fixed bottom bar with 4 tabs:
+  - Home (active by default)
+  - Market
+  - Trade
+  - Assets
+- Icon + label for each tab
+- Active state in cyan color
+- Inactive state in gray
+- Smooth color transitions
+- Grid layout for equal spacing
+
+## Design System
+
+### Colors
+- **Background**: #1a2332 (dark slate)
+- **Secondary BG**: #0f1621 (darker)
+- **Accent**: #00d9d9 (cyan/turquoise)
+- **Text Primary**: #ffffff (white)
+- **Text Secondary**: #9ca3af (gray)
+- **Negative**: #ff4d6d (red/pink)
+- **Positive**: #10b981 (green - for future use)
+- **Border**: #374151 (gray)
+
+### Typography
+- Font Family: System sans-serif stack
+- Headers: Bold, white
+- Body: Regular, white/gray
+- Labels: Small (12px), uppercase for some sections
+- Prices: Bold, large for featured
+
+### Components
+- **Buttons**: Rounded, hover effects, cyan active states
+- **Cards**: Rounded corners (8px), dark backgrounds, borders
+- **Badges**: Rounded-full, colored backgrounds with opacity
+- **Icons**: 24px standard size, cyan for actions
+- **Spacing**: Consistent 16px (1rem) base spacing
 
 ## Mock Data Used
-All content currently uses mock data from `/app/frontend/src/mock.js`:
-- Artist information (name, bio, images)
-- Album/EP data (6 releases)
-- Tour dates (4 upcoming shows)
-- Social media links
-- Stats (listeners, streams, countries)
+All content uses mock data from `/app/frontend/src/cryptoMock.js`:
+- 15 cryptocurrency trading pairs
+- Realistic prices and 24h changes
+- Featured cryptos (BTC, ETH, ETC)
+- News headline
+- Quick action items
+
+## Current State
+- ✅ Fully functional UI matching ZOOMEX design
+- ✅ Responsive mobile-first layout
+- ✅ All sections implemented
+- ✅ Mock data displaying correctly
+- ✅ Interactive tabs and navigation
+- ⚠️ Uses mock data (no live price feeds)
+- ⚠️ No backend/trading functionality
 
 ## Prioritized Backlog
 
 ### P0 - Critical (Future Backend)
-- Backend API for dynamic content management
-- Contact form email integration
-- Newsletter subscription backend
-- Admin panel for content updates
+- WebSocket integration for real-time price updates
+- User authentication system
+- Trading functionality (buy/sell)
+- Wallet integration
+- Transaction history
 
 ### P1 - High Priority Features
-- Audio player integration (Spotify/SoundCloud embed)
-- Video/media gallery section
-- Press kit download section
-- Mailing list integration
-- Social media feed integration
+- Live market data API integration
+- Price charts/candlesticks
+- Order book display
+- Portfolio tracking
+- Deposit/withdrawal functionality
+- KYC verification flow
 
 ### P2 - Nice to Have
-- Blog/news section
-- Merchandise store integration
-- Fan club/members area
-- Show ticket purchase integration
-- Analytics tracking
-- SEO optimization
+- Push notifications for price alerts
+- Advanced trading features (limit orders, stop-loss)
+- Trading analytics and insights
 - Multi-language support
+- Dark/light theme toggle
+- Mobile app conversion
+- Social trading features
 
 ## Next Action Items
-1. User review and feedback collection
-2. Content finalization (real artist info, images)
-3. Backend development planning (if needed)
-4. Email integration for contact form
-5. Audio/music player integration
-6. Performance optimization
-7. SEO and meta tags implementation
+1. Integrate live cryptocurrency price API (e.g., Binance, CoinGecko)
+2. Add price charts using charting library (TradingView, Recharts)
+3. Implement WebSocket for real-time updates
+4. Build backend for user management
+5. Add wallet connection functionality
+6. Implement trading engine
+7. Security hardening and testing
+8. Performance optimization for large datasets
+
+## Technical Notes
+- Hot reload enabled for development
+- Component-based architecture for reusability
+- Tailwind CSS for styling consistency
+- Lucide React for icons
+- Mock data easily replaceable with API calls
