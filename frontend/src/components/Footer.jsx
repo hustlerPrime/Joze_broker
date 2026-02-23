@@ -1,13 +1,13 @@
 import React from 'react';
-import { Music } from 'lucide-react';
+import { Music, Instagram, Youtube, Cloud, Twitter } from 'lucide-react';
 
 const Footer = ({ data }) => {
   const socialIcons = [
-    { name: 'Spotify', url: data.socialLinks.spotify, icon: '🎵' },
-    { name: 'Instagram', url: data.socialLinks.instagram, icon: '📷' },
-    { name: 'YouTube', url: data.socialLinks.youtube, icon: '📺' },
-    { name: 'SoundCloud', url: data.socialLinks.soundcloud, icon: '☁️' },
-    { name: 'Twitter', url: data.socialLinks.twitter, icon: '🐦' }
+    { name: 'Spotify', url: data.socialLinks.spotify, Icon: Music },
+    { name: 'Instagram', url: data.socialLinks.instagram, Icon: Instagram },
+    { name: 'YouTube', url: data.socialLinks.youtube, Icon: Youtube },
+    { name: 'SoundCloud', url: data.socialLinks.soundcloud, Icon: Cloud },
+    { name: 'Twitter', url: data.socialLinks.twitter, Icon: Twitter }
   ];
   
   return (
@@ -83,18 +83,21 @@ const Footer = ({ data }) => {
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           {/* Social Links */}
           <div className="flex gap-4">
-            {socialIcons.map((social) => (
-              <a
-                key={social.name}
-                href={social.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-10 h-10 bg-white bg-opacity-10 hover:bg-[#ffd1e7] text-white hover:text-black rounded-full flex items-center justify-center transition-all duration-300 text-lg"
-                aria-label={social.name}
-              >
-                {social.icon}
-              </a>
-            ))}
+            {socialIcons.map((social) => {
+              const IconComponent = social.Icon;
+              return (
+                <a
+                  key={social.name}
+                  href={social.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-10 h-10 bg-white bg-opacity-10 hover:bg-[#ffd1e7] text-white hover:text-black rounded-full flex items-center justify-center transition-all duration-300"
+                  aria-label={social.name}
+                >
+                  <IconComponent className="w-5 h-5" />
+                </a>
+              );
+            })}
           </div>
           
           {/* Copyright */}
